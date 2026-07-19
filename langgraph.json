@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "basic_demo": "./langgraph_bdcc/basic_graph.py:graph",
+    "agentic_rag": "./langgraph_bdcc/rag_graph.py:graph"
+  },
+  "env": ".env"
+}
